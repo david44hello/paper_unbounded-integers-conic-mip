@@ -1,0 +1,82 @@
+\begin{figure}[t]
+\centering
+\resizebox{0.85\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\footnotesize,
+  panel/.style={draw=black!35, rounded corners=6pt, fill=white, inner sep=0pt},
+  hdr/.style={font=\small\bfseries, anchor=west},
+  beforebox/.style={draw=opengrey, fill=opengreyfill, rounded corners=3.5pt, inner sep=5pt, align=left, font=\footnotesize\raggedright},
+  afterbox/.style={draw=okgreen, fill=okgreenfill, rounded corners=3.5pt, inner sep=5pt, align=left, font=\footnotesize\raggedright},
+  arr/.style={-{Stealth[length=2.8mm]}, very thick, accentblue}
+]
+
+\draw[panel] (0.0, 0.0) rectangle (9.6, 12.60);
+\node[hdr] at (0.35, 12.15) {(a) Conic MIP Hierarchy ($B = \infty$, Thm.~\ref*{thm:four-way-mip})};
+
+\node[anchor=west, font=\footnotesize\bfseries, text=black!75] at (0.35, 11.54) {BEFORE ($k = 0$~\cite{BT01,GPT13,Faw19,Tar51}; MIP~\cite{Mey74,Jer87,LVZ22}):};
+\node[beforebox, text width=8.55cm, anchor=north] at (4.80, 11.28) {
+  \textbf{Known:} Without integers ($k = 0$), $\mathrm{LP} \subsetneq \mathrm{SOCP} \subsetneq \mathrm{PSD} \subsetneq \mathrm{CONVEX}$. Rational compact MILPs reduce to finite polytope unions~\cite{Jer87,Mey74}. That $D_2 \notin \mathrm{MIP\text{-}LP}_{B=\infty}$ is elementary; $S^{n-1} \notin \mathrm{MIP\text{-}CONVEX}_{B=\infty}$ follows from~\cite[Lem.~4.1]{LVZ22}.\\[2pt]
+  \textbf{Unknown:} Do finitely many \textbf{unbounded integers} (real data) collapse $\mathrm{PSD}$ to $\mathrm{SOCP}$, or $\mathrm{CONVEX}$ to $\mathrm{PSD}$, on compact convex bodies, or evade $\Omega(n\log\frac{1}{\delta})$ integer variables on $S^{n-1}$?
+};
+
+\draw[arr] (4.80, 7.66) -- (4.80, 7.08);
+
+\node[anchor=west, font=\footnotesize\bfseries, text=okgreen!80!black] at (0.35, 6.76) {AFTER (Strict $4$-Way Chain \& $S^{n-1}$ Packing):};
+
+\node[draw=okgreen, fill=okgreenfill, thick, rounded corners=2.5pt, font=\scriptsize\bfseries, inner sep=3pt] at (1.18, 6.02) {$\mathrm{MIP\text{-}LP}$};
+\node[draw=accentblue, fill=accentbluefill, thick, rounded corners=2.5pt, font=\scriptsize\bfseries, inner sep=3pt] at (3.44, 6.02) {$\mathrm{MIP\text{-}SOCP}$};
+\node[draw=accentpurple, fill=accentpurplefill, thick, rounded corners=2.5pt, font=\scriptsize\bfseries, inner sep=3pt] at (5.84, 6.02) {$\mathrm{MIP\text{-}PSD}$};
+\node[draw=accentamber, fill=accentamberfill, thick, rounded corners=2.5pt, font=\scriptsize\bfseries, inner sep=3pt] at (8.34, 6.02) {$\mathrm{MIP\text{-}CONVEX}$};
+\node[font=\footnotesize\bfseries] at (2.28, 6.02) {$\subsetneq$};
+\node[font=\footnotesize\bfseries] at (4.68, 6.02) {$\subsetneq$};
+\node[font=\footnotesize\bfseries] at (7.00, 6.02) {$\subsetneq$};
+\node[font=\scriptsize\bfseries, text=failred!85!black] at (2.28, 5.48) {$D_2$};
+\node[font=\scriptsize\bfseries, text=failred!85!black] at (4.68, 5.48) {$\mathcal{S}_3$};
+\node[font=\scriptsize\bfseries, text=failred!85!black] at (7.00, 5.48) {$K_{\exp}$};
+
+\node[afterbox, text width=8.55cm, anchor=north] at (4.80, 5.06) {
+  \textbf{Strict separation on compact convex bodies (Thm.~\ref*{thm:four-way-mip}(a)):}
+  \begin{itemize}[leftmargin=1.3em,itemsep=2pt,topsep=2pt]
+    \item Unit disk $D_2 \in \mathrm{SOCP} \setminus \mathrm{MIP\text{-}LP}_{B=\infty}$ (elementary);
+    \item $3 \times 3$ spectrahedron $\mathcal{S}_3 \in \mathrm{PSD} \setminus \mathrm{MIP\text{-}SOCP}_{B=\infty}$;
+    \item Truncated exponential epigraph $K_{\exp} \in \mathrm{CONVEX} \setminus \mathrm{MIP\text{-}PSD}_{B=\infty}$.
+  \end{itemize}
+  \vspace{2pt}
+  \textbf{Sphere approximation barrier ($\delta \in (0, 1/16)$, Thm.~\ref*{thm:four-way-mip}(b)):}\\[1pt]
+  Every $\mathrm{MIP\text{-}CONVEX}_{B=\infty}$ $\delta$-approximation of $S^{n-1}$ needs $k \ge \max\!\bigl((1 - H_2(4\delta))n,\; \frac{n-1}{2}\log_2(1/\delta) - (3n - 2)\bigr)$ integer variables.
+};
+
+\draw[panel] (10.1, 0.0) rectangle (19.7, 12.60);
+\node[hdr] at (10.45, 12.15) {(b) Direct $\mathrm{MIP\text{-}LP}$ Polytopality ($B = \infty$, Thm.~\ref*{thm:miplp-collapse})};
+
+\node[anchor=west, font=\footnotesize\bfseries, text=black!75] at (10.45, 11.54) {BEFORE (Continuous $k = 0$ lifts~\cite{Bal79,BN01,Zie95}):};
+\node[beforebox, text width=8.55cm, anchor=north] at (14.90, 11.28) {
+  \textbf{Known ($k = 0$):} Without integers, an $f$-inequality LP lift projects to a polyhedron with $\le \binom{f}{\lfloor f/2\rfloor}$ facets; on $B_2^n$, $O(n\log\frac{1}{\varepsilon})$ inequalities suffice and $\Omega(n\log\frac{1}{\varepsilon})$ are required~\cite[Prop.~3.1]{BN01}.\\[2pt]
+  \textbf{Unknown:} Can arbitrarily many unbounded integers $k$ (real data) in a \emph{direct} union $K = \bigcup_{\mathbf{y}} Q_{\mathbf{y}}$ break this facet ceiling or beat $\Omega(n\log\frac{1}{\varepsilon})$ on $B_2^n$ or $B_p^n$?
+};
+
+\draw[arr] (14.90, 7.66) -- (14.90, 7.08);
+
+\node[anchor=west, font=\footnotesize\bfseries, text=okgreen!80!black] at (10.45, 6.76) {AFTER (Collapse Back to the $k = 0$ Facet Ceiling):};
+
+\draw[fill=okgreenfill, draw=okgreen, thick, rounded corners=2.5pt] (10.50, 5.48) rectangle (14.70, 6.46);
+\node[font=\scriptsize\bfseries, align=center, text=okgreen!85!black] at (12.60, 5.97) {Facet Ceiling\\[-1pt]$F(K) \le \binom{f}{\lfloor f/2 \rfloor} < 2^f$};
+
+\draw[fill=failredfill, draw=failred, thick, rounded corners=2.5pt] (15.00, 5.48) rectangle (19.30, 6.46);
+\node[font=\scriptsize\bfseries, align=center, text=failred!85!black] at (17.15, 5.97) {Independent of $k, s_{\mathrm{cont}}$\\[-1pt]Direct $B_2^n$ rate unchanged};
+
+\node[afterbox, text width=8.55cm, anchor=north] at (14.90, 5.06) {
+  \textbf{All-dimension collapse to polytopes (Lem.~\ref*{lem:sperner-fibers}, Thm.~\ref*{thm:miplp-collapse}):}
+  \begin{itemize}[leftmargin=1.3em,itemsep=2pt,topsep=2pt]
+    \item \textbf{Shared normals:} Every integer fiber draws from the same $\le \binom{f}{\lfloor f/2\rfloor}$ facet normals, forcing $K$ itself to be a polytope with $\le \binom{f}{\lfloor f/2\rfloor}$ facets;
+    \item \textbf{Regular $N$-gon:} direct representation needs $f > \log_2 N$;
+    \item \textbf{Euclidean ball $B_2^n$ ($\varepsilon \in (0,1)$):} $f > \frac{n-1}{2}\log_2\frac{1}{2\varepsilon} + 1$, preserving the $k = 0$ order of~\cite[Prop.~3.1]{BN01};
+    \item \textbf{All $\ell_p$-balls $B_p^n$ ($1 < p < \infty$):} $f = \Omega_p(n\log\frac{1}{\varepsilon})$ for small $\varepsilon$.
+  \end{itemize}
+};
+
+\end{tikzpicture}%
+}
+\caption{\textbf{Before-and-after overview of our two main results on unbounded-integer ($B = \infty$) conic MIP extended formulations.} Grey boxes summarize the prior state; green boxes summarize our proved results; red highlights proved impossibility barriers and explicit separating witnesses ($D_2$, $\mathcal{S}_3$, $K_{\exp}$). Panel~(a): strict four-way conic separation at $B = \infty$ (with arbitrary real data) and quantitative Hausdorff lower bounds on $S^{n-1}$ (Theorem~\ref{thm:four-way-mip}). Panel~(b): direct $\mathrm{MIP\text{-}LP}$ collapse back to the $k = 0$ Sperner facet ceiling ($F \le \binom{f}{\lfloor f/2\rfloor}$, independent of $k$ and $s_{\mathrm{cont}}$) and $\Omega_p(n\log(1/\varepsilon))$ lower bounds on $B_2^n$ and all $B_p^n$ ($1 < p < \infty$; Lemma~\ref{lem:sperner-fibers} and Theorem~\ref{thm:miplp-collapse}).}
+\label{fig:before-after}
+\end{figure}
