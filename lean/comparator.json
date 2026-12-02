@@ -1,0 +1,24 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "ConicMIP.Paper.thm_four_way_mip_a",
+    "ConicMIP.Paper.thm_four_way_mip_b",
+    "ConicMIP.Paper.thm_four_way_mip_b_tightness",
+    "ConicMIP.Paper.cor_sphere_not_mip_convex",
+    "ConicMIP.Paper.lem_sperner_fibers",
+    "ConicMIP.Paper.thm_miplp_collapse_a",
+    "ConicMIP.Paper.thm_miplp_collapse_a_ngon",
+    "ConicMIP.Paper.thm_miplp_collapse_b",
+    "ConicMIP.Paper.thm_miplp_collapse_c",
+    "ConicMIP.Paper.cor_miplp_collapse_c_asymptotic",
+    "ConicMIP.Paper.rem_conv_miplp_unbounded_facets"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

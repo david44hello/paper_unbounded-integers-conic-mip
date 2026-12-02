@@ -1,7 +1,12 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Data.Matrix.Basic
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import ConicMIP.Defs.Cones
+module
+
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import ConicMIP.Defs.Cones
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Moment-Curve Slack Matrices and Second-Order Cone Factorizations

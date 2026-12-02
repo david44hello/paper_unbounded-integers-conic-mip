@@ -1,14 +1,19 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-import Mathlib.Analysis.Convex.Gauge
-import Mathlib.Analysis.Convex.Cone.Basic
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Topology.Baire.CompleteMetrizable
-import ConicMIP.Defs.Geometry
-import ConicMIP.Defs.DirectMipLP
-import ConicMIP.Proofs.SpernerFibers
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.Analysis.Convex.Gauge
+public import Mathlib.Analysis.Convex.Cone.Basic
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Topology.Baire.CompleteMetrizable
+public import ConicMIP.Defs.Geometry
+public import ConicMIP.Defs.DirectMipLP
+public import ConicMIP.Proofs.SpernerFibers
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Section 4: Direct `MIP-LP` Collapse to Polytopes and Regular `N`-Gon Barrier

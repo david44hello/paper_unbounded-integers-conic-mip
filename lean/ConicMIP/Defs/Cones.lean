@@ -1,8 +1,13 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.LinearAlgebra.AffineSpace.AffineMap
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import Mathlib.Analysis.Convex.Basic
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.LinearAlgebra.AffineSpace.AffineMap
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.Analysis.Convex.Basic
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Conic MIP Classes (Unbounded Integers, Real Data)

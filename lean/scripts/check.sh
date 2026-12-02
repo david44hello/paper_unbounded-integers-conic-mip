@@ -16,7 +16,7 @@ scan_sources() {
     # Deliberately conservative: forbidden words in comments/strings also fail.
     # Scan hidden/untracked Lean files too; dependencies, Git data, and root backups are excluded.
     (cd "$source_dir" && rg --hidden --no-ignore -n -w --glob '*.lean' \
-        --glob '!.lake/**' --glob '!.git/**' --glob '!versions/**' "$forbidden" .) || status=$?
+        --glob '!.lake/**' --glob '!.git/**' --glob '!versions/**' --glob '!RegistryChallenge.lean' "$forbidden" .) || status=$?
     if (( status == 0 )); then
         echo 'ERROR: proof hole or forbidden proof construct in local Lean sources.' >&2
         failed=1

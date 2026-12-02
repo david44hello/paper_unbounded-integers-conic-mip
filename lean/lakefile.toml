@@ -13,3 +13,13 @@ name = "ConicMIP"
 globs = ["ConicMIP", "ConicMIP.+"]
 leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
 weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "RegistryChallenge"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+weakLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "RegistrySolution"
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+weakLeanArgs = ["-j1"]

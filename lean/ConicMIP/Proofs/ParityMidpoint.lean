@@ -1,13 +1,18 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Analysis.Convex.Hull
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
-import Mathlib.Topology.MetricSpace.HausdorffDistance
-import ConicMIP.Defs.Cones
-import ConicMIP.Defs.Geometry
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import ConicMIP.Defs.Cones
+public import ConicMIP.Defs.Geometry
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Section 3(b): Approximate Parity-Midpoint Barrier on `S^{n-1}` and Tightness

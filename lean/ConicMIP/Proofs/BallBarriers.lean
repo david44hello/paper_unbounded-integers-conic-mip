@@ -1,19 +1,24 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.SpecialFunctions.Log.Base
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
-import Mathlib.Analysis.Convex.SpecificFunctions.Pow
-import Mathlib.Analysis.MeanInequalities
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
-import Mathlib.MeasureTheory.Measure.Haar.Unique
-import ConicMIP.Defs.Geometry
-import ConicMIP.Defs.DirectMipLP
-import ConicMIP.Proofs.SpernerFibers
-import ConicMIP.Proofs.MipLPCollapse
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.SpecialFunctions.Log.Base
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv
+public import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+public import Mathlib.Analysis.MeanInequalities
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import ConicMIP.Defs.Geometry
+public import ConicMIP.Defs.DirectMipLP
+public import ConicMIP.Proofs.SpernerFibers
+public import ConicMIP.Proofs.MipLPCollapse
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Section 4: Euclidean and `ℓ_p`-Ball Approximation Lower Bounds (Theorem 4.2(b, c))

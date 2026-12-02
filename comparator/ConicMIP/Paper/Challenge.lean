@@ -1,13 +1,18 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-import Mathlib.Algebra.Group.Pointwise.Set.Basic
-import Mathlib.Analysis.Convex.Hull
-import ConicMIP.Defs.Cones
-import ConicMIP.Defs.Geometry
-import ConicMIP.Defs.DirectMipLP
-import ConicMIP.Defs.SOCRank
-import ConicMIP.Defs.Semialgebraic
+module
+
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+public import Mathlib.Algebra.Group.Pointwise.Set.Basic
+public import Mathlib.Analysis.Convex.Hull
+public import ConicMIP.Defs.Cones
+public import ConicMIP.Defs.Geometry
+public import ConicMIP.Defs.DirectMipLP
+public import ConicMIP.Defs.SOCRank
+public import ConicMIP.Defs.Semialgebraic
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Formal Statements of Paper Claims

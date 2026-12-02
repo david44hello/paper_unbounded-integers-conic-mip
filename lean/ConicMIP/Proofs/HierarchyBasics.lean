@@ -1,16 +1,21 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.Convex.SpecificFunctions.Basic
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
-import Mathlib.Analysis.Real.Pi.Bounds
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.Topology.Baire.CompleteMetrizable
-import Mathlib.Topology.Baire.Lemmas
-import Mathlib.Topology.MetricSpace.Bounded
-import Mathlib.Topology.Algebra.Module.FiniteDimension
-import ConicMIP.Defs.Cones
-import ConicMIP.Defs.Geometry
-import ConicMIP.Defs.DirectMipLP
+module
+
+public import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+public import Mathlib.Analysis.Real.Pi.Bounds
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Topology.Baire.CompleteMetrizable
+public import Mathlib.Topology.Baire.Lemmas
+public import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import ConicMIP.Defs.Cones
+public import ConicMIP.Defs.Geometry
+public import ConicMIP.Defs.DirectMipLP
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Hierarchy Inclusions, Witness Membership, and `D₂ ∉ MIP-LP_{B=∞}`

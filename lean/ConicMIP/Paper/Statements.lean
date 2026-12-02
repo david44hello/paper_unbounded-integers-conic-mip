@@ -1,22 +1,27 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-import Mathlib.Algebra.Group.Pointwise.Set.Basic
-import Mathlib.Analysis.Convex.Hull
-import ConicMIP.Defs.Cones
-import ConicMIP.Defs.Geometry
-import ConicMIP.Defs.DirectMipLP
-import ConicMIP.Defs.SOCRank
-import ConicMIP.Defs.Semialgebraic
-import ConicMIP.Proofs.HierarchyBasics
-import ConicMIP.Proofs.FawziSOC
-import ConicMIP.Proofs.TarskiQE
-import ConicMIP.Proofs.KExpSeparation
-import ConicMIP.Proofs.ParityMidpoint
-import ConicMIP.Proofs.SpernerFibers
-import ConicMIP.Proofs.MipLPCollapse
-import ConicMIP.Proofs.BallBarriers
-import ConicMIP.Proofs.ConvexHullFacets
+module
+
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+public import Mathlib.Algebra.Group.Pointwise.Set.Basic
+public import Mathlib.Analysis.Convex.Hull
+public import ConicMIP.Defs.Cones
+public import ConicMIP.Defs.Geometry
+public import ConicMIP.Defs.DirectMipLP
+public import ConicMIP.Defs.SOCRank
+public import ConicMIP.Defs.Semialgebraic
+public import ConicMIP.Proofs.HierarchyBasics
+public import ConicMIP.Proofs.FawziSOC
+public import ConicMIP.Proofs.TarskiQE
+public import ConicMIP.Proofs.KExpSeparation
+public import ConicMIP.Proofs.ParityMidpoint
+public import ConicMIP.Proofs.SpernerFibers
+public import ConicMIP.Proofs.MipLPCollapse
+public import ConicMIP.Proofs.BallBarriers
+public import ConicMIP.Proofs.ConvexHullFacets
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Formal Statements of Paper Claims

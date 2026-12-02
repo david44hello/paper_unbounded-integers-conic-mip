@@ -1,6 +1,11 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Data.Matrix.Basic
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Data.Matrix.Basic
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Direct Unbounded-Integer MIP-LP Representations and Projection Cones

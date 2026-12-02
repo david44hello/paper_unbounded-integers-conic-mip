@@ -1,8 +1,13 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Algebra.MvPolynomial.Basic
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.Data.Finset.Basic
-import Mathlib.Basic.Real.Basic
+module
+
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Data.Finset.Basic
+public import Mathlib.Basic.Real.Basic
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Semialgebraic Sets in `ℝ^n`

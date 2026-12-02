@@ -1,18 +1,23 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.Convex.Cone.Basic
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Data.Matrix.Mul
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.Topology.Baire.CompleteMetrizable
-import Mathlib.Topology.Baire.Lemmas
-import Mathlib.Topology.Compactness.Compact
-import ConicMIP.Defs.Cones
-import ConicMIP.Defs.Geometry
-import ConicMIP.Defs.SOCRank
-import ConicMIP.Proofs.HierarchyBasics
+module
+
+public import Mathlib.Analysis.Convex.Cone.Basic
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+public import Mathlib.Topology.Baire.CompleteMetrizable
+public import Mathlib.Topology.Baire.Lemmas
+public import Mathlib.Topology.Compactness.Compact
+public import ConicMIP.Defs.Cones
+public import ConicMIP.Defs.Geometry
+public import ConicMIP.Defs.SOCRank
+public import ConicMIP.Proofs.HierarchyBasics
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # `S₃ ∉ MIP-SOCP_{B=∞}`: Tower Reduction, Facial Duality, and Fawzi's Theorem

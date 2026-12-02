@@ -1,16 +1,21 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Matrix.Spectrum
-import Mathlib.Analysis.Matrix.PosDef
-import Mathlib.Analysis.Calculus.Deriv.Polynomial
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.Algebra.MvPolynomial.Equiv
-import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
-import Mathlib.Topology.Baire.CompleteMetrizable
-import ConicMIP.Defs.Cones
-import ConicMIP.Defs.Geometry
-import ConicMIP.Defs.Semialgebraic
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Matrix.Spectrum
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.Analysis.Calculus.Deriv.Polynomial
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Algebra.MvPolynomial.Equiv
+public import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
+public import Mathlib.Topology.Baire.CompleteMetrizable
+public import ConicMIP.Defs.Cones
+public import ConicMIP.Defs.Geometry
+public import ConicMIP.Defs.Semialgebraic
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Section 3(a): Truncated Exponential Epigraph Separation (`K_exp ∉ MIP-PSD_{B=∞}`)

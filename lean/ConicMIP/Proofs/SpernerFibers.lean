@@ -1,8 +1,13 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Combinatorics.SetFamily.LYM
-import Mathlib.Data.Matrix.Basic
-import ConicMIP.Defs.DirectMipLP
+module
+
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Combinatorics.SetFamily.LYM
+public import Mathlib.Data.Matrix.Basic
+public import ConicMIP.Defs.DirectMipLP
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Section 4: Projection-Cone Sperner Antichain Bound on All Fibers (Lemma 4.1)

@@ -1,11 +1,16 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
-import Mathlib.Analysis.Convex.Hull
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Data.Nat.Fib.Basic
-import Mathlib.Topology.Algebra.Module.FiniteDimension
-import ConicMIP.Defs.DirectMipLP
-import ConicMIP.Defs.Geometry
+module
+
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Data.Nat.Fib.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import ConicMIP.Defs.DirectMipLP
+public import ConicMIP.Defs.Geometry
+
+set_option backward.proofsInPublic true
+@[expose] public section
 
 /-!
 # Section 5 Remark: Unboundedly Many Facets for Outer Convex Hulls at Fixed `f`

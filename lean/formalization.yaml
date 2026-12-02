@@ -1,0 +1,159 @@
+version: v0.4
+project:
+  name: Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds
+  description: >-
+    This formalization proves unconditionally in Lean 4 from Lean's three standard axioms alone
+    (propext, Classical.choice, Quot.sound) with zero custom axioms and zero sorry every numbered
+    result, corollary, proof step, and remark (35 declarations total) of the standalone v2.00 paper:
+    (1) finitely many unbounded integer variables with arbitrary real data preserve the strict
+    four-way conic hierarchy MIP-LP < MIP-SOCP < MIP-PSD < MIP-CONVEX (witnessed by the unit disk
+    D_2, the 3x3 density-matrix spectrahedron S_3, and the truncated exponential epigraph K_exp),
+    and delta-Hausdorff approximation of the unit sphere S^{n-1} (n >= 2, delta in (0, 1/16)) by
+    any unbounded-integer MIP-CONVEX set requires max((1 - H_2(4 delta)) n, ((n-1)/2) log_2(1/delta)
+    - (3n - 2)) integer variables (with matching ((n-1)/2) log_2(1/delta) + c n upper rate);
+    (2) by a Sperner antichain bound on projection-cone extreme rays, every compact convex body
+    K in R^n (n >= 2) directly represented as K = union_y Q_y by an f-inequality unbounded-integer
+    MIP-LP (with arbitrarily many integer and continuous auxiliary variables) collapses to a convex
+    polytope with at most binom(f, floor(f/2)) facets, preserving the continuous lower bounds
+    f > log_2 N on the regular N-gon, f > ((n-1)/2) log_2((1+eps)^2/(2 eps + eps^2)) + 1 on the
+    Euclidean ball B_2^n, and f = Omega_p(n log_2(1/eps)) on every l_p-ball B_p^n (1 < p < infinity);
+    and (3) contrastingly, taking an outer convex hull conv(union_y Q_y) of finite fiber sets can
+    yield arbitrarily many facets at fixed f = 8.
+  authors:
+  - Dave Goel
+  license: Apache-2.0
+  responsible_maintainers:
+  - Dave Goel
+classification:
+  arxiv:
+  - math.OC
+  - math.MG
+  - math.CO
+  msc2020:
+  - 90C11
+  - 90C22
+  - 52B05
+sources:
+- title: Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds
+  authors:
+  - Dave Goel
+  id: 10.5281/zenodo.24736170
+  type: paper
+  location: https://doi.org/10.5281/zenodo.24736170
+  relationship: formalizes
+status:
+  scope: >-
+    Formalizes the standalone v2.00 paper (10.5281/zenodo.24736170, 10 pp.; no expanded edition) in
+    Lean 4.35.0: all 35 declarations in ConicMIP.Paper.Statements (35 of 35 rows in CLAIM_MAP.tsv)
+    are proved unconditionally from Lean's three standard axioms alone (propext, Classical.choice,
+    Quot.sound) with zero sorry anywhere in the proof library, zero custom axioms, zero external
+    mathematical hypotheses, and zero computer checks. The self-contained Mathlib-only Palomar
+    challenge (RegistryChallenge.lean) compares all 11 headline declarations covering Theorem
+    3.1(a)-(b) (with tightness rate and exact-sphere remark), Lemma 4.1, Theorem 4.2(a)-(c) (with
+    regular N-gon and asymptotic l_p-ball corollaries), and the Section 5 outer-convex-hull remark;
+    all 24 remaining supporting proof steps and Section 2 preliminaries in ConicMIP.Paper.Statements
+    are also proved unconditionally and checked by the 35-target comparator. Prior literature
+    citations, expository roadmap text, and Section 5 open directions are not formalized. Posted
+    v2.00 edition: 10-page PDF (10.5281/zenodo.24736170, concept 10.5281/zenodo.24716510, Hexagon
+    2612.00099, PDF MD5 96c30ee21315fda077e5296c8e9c59de).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    tool_setup: AI agents wrote Lean and carried out machine checks under the author's direction.
+fidelity:
+  divergences: >-
+    None on any formalized statement of the v2.00 paper (10.5281/zenodo.24736170). As documented in
+    lean/AUDIT_NOTES.md, two internal proof routes differ from the printed sketches while proving
+    identical formal statements: Theorem 3.1(b) tightness proves the uniform rate
+    k <= ((n-1)/2) log_2(1/delta) + 5 n via binary-indexed convex tangent disks (rather than the
+    printed polytope-boundary facet sketch), and Theorem 4.2(a) uses a Baire-category minimal
+    active-face argument on the boundary (rather than Hausdorff measure and radial projection).
+review:
+  status: agent-reviewed
+  reviewers:
+  - Google Gemini
+  notes: >-
+    The independent reviewer matched all 11 compared declarations (Theorems 3.1 and 4.2, Lemma 4.1,
+    their corollaries, and Section 5 remark) against the posted v2.00 Zenodo PDF
+    (10.5281/zenodo.24736170, MD5 96c30ee21315fda077e5296c8e9c59de), verified that the only library
+    edits relative to tag v2.00 are Lean 4.35 module-mode headers (zero non-header body changes
+    across all library files), cold-built the Lean 4.35.0 module-mode project, ran the 35/35 axiom
+    and source-policy audit, and ran the 11-target Palomar registry comparator (standard, nanoda
+    0.4.32, 6-kernel paranoid, and negative changed-definition control). The 35-target paper
+    comparator (6-kernel paranoid) and whole-library kernel replay (leanchecker,
+    leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron) ran during packaging on the
+    byte-identical Lean tree; the reviewer checked their input hashes and log records.
+alignment:
+  namespace: ConicMIP.Paper
+  statements:
+  - source: Theorem 3.1(a) four-way strict conic MIP hierarchy separation (p. 4)
+    lean: ConicMIP.Paper.thm_four_way_mip_a
+    module: RegistryChallenge
+    status: proved
+    note: Proves MIP-LP <= MIP-SOCP <= MIP-PSD <= MIP-CONVEX and strict separations via compact
+      convex bodies D_2, S_3 (in both R^5 and 3x3 matrix form), and K_exp.
+  - source: Theorem 3.1(b) quantitative approximate MIP-CONVEX barrier on S^{n-1} (p. 4)
+    lean: ConicMIP.Paper.thm_four_way_mip_b
+    module: RegistryChallenge
+    status: proved
+    note: For n >= 2 and delta in (0, 1/16), d_H(S, S^{n-1}) <= delta forces
+      k >= max((1 - H_2(4 delta)) n, ((n-1)/2) log_2(1/delta) - (3n - 2)).
+  - source: Theorem 3.1(b) tightness rate on S^{n-1} (p. 6)
+    lean: ConicMIP.Paper.thm_four_way_mip_b_tightness
+    module: RegistryChallenge
+    status: proved
+    note: Exhibits universal c > 0 such that for every n >= 2 and delta in (0, 1/4], some
+      MIP-CONVEX set delta-approximates S^{n-1} with k <= ((n-1)/2) log_2(1/delta) + c n.
+  - source: Figure 1(a) background remark that exact S^{n-1} is not in MIP-CONVEX (pp. 1-2)
+    lean: ConicMIP.Paper.cor_sphere_not_mip_convex
+    module: RegistryChallenge
+    status: proved
+    note: Proves that the exact unit sphere S^{n-1} does not belong to MIP-CONVEX_{B=infinity} for
+      every n >= 2.
+  - source: Lemma 4.1 projection-cone Sperner antichain bound on all fibers (p. 7)
+    lean: ConicMIP.Paper.lem_sperner_fibers
+    module: RegistryChallenge
+    status: proved
+    note: For fixed (A, E) with f >= 1, a fixed unit-normal set N of size <= binom(f, floor(f/2))
+      < 2^f (independent of k, C, b, y, s_cont) defines every nonempty fiber Q_y.
+  - source: Theorem 4.2(a) direct MIP-LP collapse to a polytope (p. 7)
+    lean: ConicMIP.Paper.thm_miplp_collapse_a
+    module: RegistryChallenge
+    status: proved
+    note: Every compact convex body K in R^n (n >= 2) with a direct f-inequality unbounded-integer
+      MIP-LP representation is a convex polytope with at most binom(f, floor(f/2)) facets.
+  - source: Theorem 4.2(a) regular N-gon lower bound (p. 7)
+    lean: ConicMIP.Paper.thm_miplp_collapse_a_ngon
+    module: RegistryChallenge
+    status: proved
+    note: Directly representing the regular N-gon P_N in R^2 (N >= 3) requires f > log_2 N.
+  - source: Theorem 4.2(b) Euclidean ball B_2^n lower bound (p. 8)
+    lean: ConicMIP.Paper.thm_miplp_collapse_b
+    module: RegistryChallenge
+    status: proved
+    note: For n >= 2 and eps in (0, 1), direct (1 + eps)-approximation of B_2^n requires
+      f > ((n-1)/2) log_2((1+eps)^2/(2 eps + eps^2)) + 1 >= ((n-1)/2) log_2(1/(2 eps)) + 1.
+  - source: Theorem 4.2(c) general l_p-ball B_p^n lower bound (p. 8)
+    lean: ConicMIP.Paper.thm_miplp_collapse_c
+    module: RegistryChallenge
+    status: proved
+    note: For n >= 2, 1 < p < infinity, r = max(p, p/(p-1)), and eps <= 2/(r * 4^r), direct
+      (1 + eps)-approximation of B_p^n requires f > ((n-1)/r) log_2(2(1+eps)/(r eps)) - (2n - 1).
+  - source: Theorem 4.2(c) asymptotic Omega_p(n log_2(1/eps)) corollary (pp. 1-3, 8)
+    lean: ConicMIP.Paper.cor_miplp_collapse_c_asymptotic
+    module: RegistryChallenge
+    status: proved
+    note: For every 1 < p < infinity, there exist c_p, eps_p > 0 such that f >= c_p n log_2(1/eps)
+      for all n >= 2 and eps in (0, eps_p].
+  - source: Section 5 Discussion remark on outer convex hulls conv(union_y Q_y) (p. 9)
+    lean: ConicMIP.Paper.rem_conv_miplp_unbounded_facets
+    module: RegistryChallenge
+    status: proved
+    note: Exhibits fixed f >= 1 (explicitly f = 8) such that for every M, a finite direct MIP-LP
+      fiber union has compact convex hull with at least M + 1 distinct unit-normal facets.
