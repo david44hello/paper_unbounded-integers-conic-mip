@@ -2,17 +2,20 @@
 
 Author: Dave Goel
 
-Copyright (C) Dave Goel 2026--now. All rights reserved.
-
 ## Paper
 
 - Zenodo (all versions): https://doi.org/10.5281/zenodo.24716510
 - Zenodo (version 1.01): https://doi.org/10.5281/zenodo.24716511
 - Hexagon: https://hexagonmath.org/2612.00099
 
-## Contents
+## What is in this repository
 
 - `paper/` — frozen PDF of the paper (`unbounded_integers_conic_mip_v1.01.pdf`).
 - `tex/` — public LaTeX source (`main_focused.tex` and `figures/`).
+- [lean/](lean/) — the Lean 4 formalization of *Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds*. Its README says what is proved and how to verify it.
+- [comparator/](comparator/) — the Lean statements with their proofs left out, and the setup that checks that the proof in `lean/` proves exactly these statements. Its README gives the one command.
 
-The Lean 4 formalization will follow with version 2.
+## Licensing
+
+- `paper/` and `tex/`: Copyright (C) Dave Goel 2026--now. All rights reserved.
+- `lean/` and `comparator/`: Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see [LICENSE](LICENSE).
