@@ -6,6 +6,7 @@ Author: Dave Goel
 
 - Hexagon: https://hexagonmath.org/2612.00099
 - Zenodo (all versions): https://doi.org/10.5281/zenodo.24716510
+- Zenodo (version 2.00): https://doi.org/10.5281/zenodo.24736170
 
 ## What is in this repository
 
