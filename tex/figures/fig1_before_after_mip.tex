@@ -15,7 +15,7 @@
 
 \node[anchor=west, font=\footnotesize\bfseries, text=black!75] at (0.35, 11.54) {BEFORE ($k = 0$~\cite{BT01,GPT13,Faw19,Tar51}; MIP~\cite{Mey74,Jer87,LVZ22}):};
 \node[beforebox, text width=8.55cm, anchor=north] at (4.80, 11.28) {
-  \textbf{Known:} Without integers ($k = 0$), $\mathrm{LP} \subsetneq \mathrm{SOCP} \subsetneq \mathrm{PSD} \subsetneq \mathrm{CONVEX}$. Rational compact MILPs reduce to finite polytope unions~\cite{Jer87,Mey74}. That $D_2 \notin \mathrm{MIP\text{-}LP}_{B=\infty}$ is elementary; $S^{n-1} \notin \mathrm{MIP\text{-}CONVEX}_{B=\infty}$ follows from~\cite[Lem.~4.1]{LVZ22}.\\[2pt]
+  \textbf{Known:} Without integers ($k = 0$), $\mathrm{LP} \subsetneq \mathrm{SOCP} \subsetneq \mathrm{PSD} \subsetneq \mathrm{CONVEX}$. Rational compact MILPs reduce to finite polytope unions~\cite{Jer87,Mey74}. That $D_2 \notin \mathrm{MIP\text{-}LP}_{B=\infty}$ is elementary; for $n \ge 2$, $S^{n-1} \notin \mathrm{MIP\text{-}CONVEX}_{B=\infty}$ follows from~\cite[Lem.~4.1]{LVZ22}.\\[2pt]
   \textbf{Unknown:} Do finitely many \textbf{unbounded integers} (real data) collapse $\mathrm{PSD}$ to $\mathrm{SOCP}$, or $\mathrm{CONVEX}$ to $\mathrm{PSD}$, on compact convex bodies, or evade $\Omega(n\log\frac{1}{\delta})$ integer variables on $S^{n-1}$?
 };
 
@@ -42,7 +42,7 @@
     \item Truncated exponential epigraph $K_{\exp} \in \mathrm{CONVEX} \setminus \mathrm{MIP\text{-}PSD}_{B=\infty}$.
   \end{itemize}
   \vspace{2pt}
-  \textbf{Sphere approximation barrier ($\delta \in (0, 1/16)$, Thm.~\ref*{thm:four-way-mip}(b)):}\\[1pt]
+  \textbf{Sphere approximation barrier ($n \ge 2$, $\delta \in (0, 1/16)$, Thm.~\ref*{thm:four-way-mip}(b)):}\\[1pt]
   Every $\mathrm{MIP\text{-}CONVEX}_{B=\infty}$ $\delta$-approximation of $S^{n-1}$ needs $k \ge \max\!\bigl((1 - H_2(4\delta))n,\; \frac{n-1}{2}\log_2(1/\delta) - (3n - 2)\bigr)$ integer variables.
 };
 
