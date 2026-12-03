@@ -20,7 +20,7 @@ This guide maps the 35 formalized declarations of *Unbounded Integers Preserve C
 | Lemma 4.1: extreme-ray support Sperner antichain and fixed normal set for all fibers (`|N|` bound independent of `s_cont`) | `step_extreme_ray_support_antichain`, `lem_sperner_fibers` | [SpernerFibers.lean](ConicMIP/Proofs/SpernerFibers.lean) | Standard axioms alone. |
 | Theorem 4.2(a): direct `MIP-LP` collapse to polytope with `≤ binom(f, ⌊f/2⌋)` facets and regular `N`-gon bound | `thm_miplp_collapse_a`, `thm_miplp_collapse_a_ngon` | [MipLPCollapse.lean](ConicMIP/Proofs/MipLPCollapse.lean) | Standard axioms alone. |
 | Theorem 4.2(b)–(c): spherical-cap integral bound, `B₂^n` lower bound, finite real coordinate `ℓ_r` Clarkson inequality, `B_p^n` lower bound, and asymptotic `Ω_p(n log(1/ε))` corollary | `step_spherical_cap_integral_bound`, `thm_miplp_collapse_b`, `step_clarkson_inequality`, `thm_miplp_collapse_c`, `cor_miplp_collapse_c_asymptotic` | [BallBarriers.lean](ConicMIP/Proofs/BallBarriers.lean) | Standard axioms alone. |
-| Section 5: finite-set outer fiber convex hulls as compact convex polytopes with `≥ M + 1` distinct facets at fixed `f = 8` | `rem_conv_miplp_unbounded_facets` | [ConvexHullFacets.lean](ConicMIP/Proofs/ConvexHullFacets.lean) | Standard axioms alone. |
+| Section 5: finite-set outer fiber convex hulls as compact convex polytopes with `≥ M + 1` distinct facets for some fixed `f ≥ 1` (witnessed internally with `f = 8`) | `rem_conv_miplp_unbounded_facets` | [ConvexHullFacets.lean](ConicMIP/Proofs/ConvexHullFacets.lean) | Standard axioms alone. |
 
 ## Proof-method differences from the printed proofs
 
@@ -33,7 +33,7 @@ Detailed proof-method and scope notes are recorded in [AUDIT_NOTES.md](AUDIT_NOT
 - **Fawzi moment-curve SOC rank & `L₃^m` compact-slice representation:** Proved from scratch in [FawziSOC.lean](ConicMIP/Proofs/FawziSOC.lean) in the exact forms used for Theorem 3.1(a).
 - **Tarski–Seidenberg real coordinate-projection closure:** Proved from scratch via the Cohen–Hörmander sign-table algorithm in [TarskiQE.lean](ConicMIP/Proofs/TarskiQE.lean) and iterated in [KExpSeparation.lean](ConicMIP/Proofs/KExpSeparation.lean).
 - **Finite real coordinate `ℓ_r` Clarkson inequality (`r ≥ 2`):** Proved from scratch in [BallBarriers.lean](ConicMIP/Proofs/BallBarriers.lean).
-- **Outer convex-hull polytopes with arbitrarily many facets:** Instantiated at fixed inequality count `f = 8` via finite Fibonacci Cassini lattice sets in [ConvexHullFacets.lean](ConicMIP/Proofs/ConvexHullFacets.lean), exposing `R.set.Finite` and `M + 1` distinct unit-normal exposed-face facets.
+- **Outer convex-hull polytopes with arbitrarily many facets:** Proves existence of a fixed `f ≥ 1` (instantiated internally at `f = 8` via finite Fibonacci Cassini lattice sets in [ConvexHullFacets.lean](ConicMIP/Proofs/ConvexHullFacets.lean)), exposing `R.set.Finite` and `M + 1` distinct unit-normal exposed-face facets.
 
 ## Checking the proof library
 

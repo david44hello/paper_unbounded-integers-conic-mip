@@ -1,6 +1,8 @@
-# Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds
+# Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds (Lean 4 Formalization)
 
 Author: Dave Goel
+
+This branch (`palomar/v2.02`) is the pure Apache-2.0 Lean 4 formalization and comparator snapshot for Palomar Registry submission (the full repository including the paper PDF and LaTeX source lives on `main` and at the Zenodo/Hexagon links below).
 
 ## Paper (v2.00)
 
@@ -8,14 +10,11 @@ Author: Dave Goel
 - Zenodo (all versions): https://doi.org/10.5281/zenodo.24716510
 - Zenodo (version 2.00): https://doi.org/10.5281/zenodo.24736170
 
-## What is in this repository
+## Contents
 
-- `paper/` — frozen PDF of the paper (`unbounded_integers_conic_mip_v2.00.pdf`, v2.00).
-- `tex/` — public LaTeX source (`main_focused.tex` and `figures/`, v2.00).
-- [lean/](lean/) — the Lean 4 formalization of *Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds* (pinned at tag [`v2.00`](https://github.com/david44hello/paper_unbounded-integers-conic-mip/tree/v2.00/lean)). Its README says what is proved and how to verify it.
+- [lean/](lean/) — the Lean 4 formalization of *Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds*, plus the Palomar Registry metadata (`formalization.yaml`), challenge (`RegistryChallenge.lean`), solution (`RegistrySolution.lean`), and comparator config (`comparator.json`). Start with [lean/README.md](lean/README.md).
 - [comparator/](comparator/) — the Lean statements with their proofs left out, and the setup that checks that the proof in `lean/` proves exactly these statements. Its README gives the one command.
 
-## Licensing
+## License
 
-- `paper/` and `tex/`: Copyright (C) Dave Goel 2026--now. All rights reserved.
-- `lean/` and `comparator/`: Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see [LICENSE](LICENSE).
+Copyright (C) Dave Goel 2026--now. All files in this snapshot are licensed under the Apache License, Version 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).

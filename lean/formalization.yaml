@@ -18,7 +18,7 @@ project:
     f > log_2 N on the regular N-gon, f > ((n-1)/2) log_2((1+eps)^2/(2 eps + eps^2)) + 1 on the
     Euclidean ball B_2^n, and f = Omega_p(n log_2(1/eps)) on every l_p-ball B_p^n (1 < p < infinity);
     and (3) contrastingly, taking an outer convex hull conv(union_y Q_y) of finite fiber sets can
-    yield arbitrarily many facets at fixed f = 8.
+    yield arbitrarily many facets for some fixed finite inequality count f >= 1.
   authors:
   - Dave Goel
   license: Apache-2.0
@@ -68,9 +68,13 @@ automation:
     tool_setup: AI agents wrote Lean and carried out machine checks under the author's direction.
 fidelity:
   divergences: >-
-    None on any formalized statement of the v2.00 paper (10.5281/zenodo.24736170). As documented in
-    lean/AUDIT_NOTES.md, two internal proof routes differ from the printed sketches while proving
-    identical formal statements: Theorem 3.1(b) tightness proves the uniform rate
+    In the Section 5 Discussion remark (ConicMIP.Paper.rem_conv_miplp_unbounded_facets), the
+    compared Lean theorem existentially quantifies the fixed inequality count (exists f : N,
+    1 <= f and ...) rather than pinning f = 8 in the theorem type (the internal proof in
+    ConvexHullFacets.lean constructs a concrete witness with f = 8). None on any other formalized
+    statement of the v2.00 paper (10.5281/zenodo.24736170). As documented in lean/AUDIT_NOTES.md,
+    two internal proof routes differ from the printed sketches while proving identical formal
+    statements: Theorem 3.1(b) tightness proves the uniform rate
     k <= ((n-1)/2) log_2(1/delta) + 5 n via binary-indexed convex tangent disks (rather than the
     printed polytope-boundary facet sketch), and Theorem 4.2(a) uses a Baire-category minimal
     active-face argument on the boundary (rather than Hausdorff measure and radial projection).
@@ -155,5 +159,7 @@ alignment:
     lean: ConicMIP.Paper.rem_conv_miplp_unbounded_facets
     module: RegistryChallenge
     status: proved
-    note: Exhibits fixed f >= 1 (explicitly f = 8) such that for every M, a finite direct MIP-LP
-      fiber union has compact convex hull with at least M + 1 distinct unit-normal facets.
+    note: Proves there exists a fixed finite inequality count f >= 1 (existential in the theorem
+      type; the internal proof constructs a witness with f = 8) such that for every M, a finite
+      direct MIP-LP fiber union has compact convex hull with at least M + 1 distinct unit-normal
+      facets.
