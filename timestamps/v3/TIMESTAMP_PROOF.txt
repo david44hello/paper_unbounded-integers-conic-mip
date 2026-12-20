@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-20 17:40:32 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 9e3b3289b1376e3edfc3d3e34a858dc3a1c0dbdbda680e6f5ea7cfc55d734239
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-20 17:40:31 UTC (signed by DigiCert, serial 0xFC72115BD3054EC5C6B9BB3F19CF20F8; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-20 17:40 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #980959 at 2026-12-20 17:44:32 UTC (block hash 00000000000000000001cf61ef7b2c03ef8ab5c1ce13712a3af6139b7ef2a23f; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -60,8 +60,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 9e3b3289b1376e3edfc3d3e34a858dc3a1c0dbdbda680e6f5ea7cfc55d734239) at 2026-12-20 17:40:31 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): Goel_Unbounded_Integers_Conic_MIP_v3.pdf.tsr certifies Goel_Unbounded_Integers_Conic_MIP_v3.pdf (SHA-256 55c1d8fd6079f47d514db01f9360925fe0bd2cb86a41bf9543e96c14bb4361f3) at 2026-12-20 17:40:31 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9e3b3289b1376e3edfc3d3e34a858dc3a1c0dbdbda680e6f5ea7cfc55d734239) — Pending Bitcoin confirmation — submitted 2026-12-20 17:40 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): Goel_Unbounded_Integers_Conic_MIP_v3.pdf.ots certifies Goel_Unbounded_Integers_Conic_MIP_v3.pdf (SHA-256 55c1d8fd6079f47d514db01f9360925fe0bd2cb86a41bf9543e96c14bb4361f3) — Pending Bitcoin confirmation — submitted 2026-12-20 17:40 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 9e3b3289b1376e3edfc3d3e34a858dc3a1c0dbdbda680e6f5ea7cfc55d734239) — Confirmed in Bitcoin block #980959 at 2026-12-20 17:44:32 UTC (block 00000000000000000001cf61ef7b2c03ef8ab5c1ce13712a3af6139b7ef2a23f).
+- OpenTimestamps (.ots): Goel_Unbounded_Integers_Conic_MIP_v3.pdf.ots certifies Goel_Unbounded_Integers_Conic_MIP_v3.pdf (SHA-256 55c1d8fd6079f47d514db01f9360925fe0bd2cb86a41bf9543e96c14bb4361f3) — Confirmed in Bitcoin block #980959 at 2026-12-20 17:44:32 UTC (block 00000000000000000001cf61ef7b2c03ef8ab5c1ce13712a3af6139b7ef2a23f).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
