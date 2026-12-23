@@ -2,22 +2,23 @@
 
 Author: Dave Goel (ORCID: https://orcid.org/0009-0008-7568-1943)
 
-## Paper (v3, December 20, 2026)
+## Paper (v4)
 
-- **PDF (v3, 10 pages):** [paper/Goel_Unbounded_Integers_Conic_MIP_v3.pdf](paper/Goel_Unbounded_Integers_Conic_MIP_v3.pdf)
-- **LaTeX source (v3):** [tex/Goel_Unbounded_Integers_Conic_MIP_v3.tex](tex/Goel_Unbounded_Integers_Conic_MIP_v3.tex)
+- **PDF (v4, 10 pages):** [paper/Goel_Unbounded_Integers_Conic_MIP_v4.pdf](paper/Goel_Unbounded_Integers_Conic_MIP_v4.pdf)
+- **LaTeX source (v4):** [tex/Goel_Unbounded_Integers_Conic_MIP_v4.tex](tex/Goel_Unbounded_Integers_Conic_MIP_v4.tex)
+- **Permanent record:** https://mathpreprints.org/EBXRO.AGOYO
 - **Hexagon:** https://hexagonmath.org/2612.00099
 - **Zenodo (all versions):** https://doi.org/10.5281/zenodo.24716510
-- **Zenodo (v3):** https://doi.org/10.5281/zenodo.25457732
+- **Zenodo (v4):** https://doi.org/10.5281/zenodo.25551808
 - **Cryptographic timestamp proofs:** [timestamps](https://github.com/david44hello/paper_unbounded-integers-conic-mip/tree/main/timestamps)
-- **Palomar Registry (`PALOMAR-2026-12-03-000061`):** https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000061&version=1 (registered from tag [`v2.02`](https://github.com/david44hello/paper_unbounded-integers-conic-mip/tree/v2.02/lean), covering 11 selected targets of Theorems 3.1 and 4.2 and Lemma 4.1)
+## Lean 4 Verification
 
-Version v3 standardizes the front-page Lean verification wording and public chronology; the mathematics and Lean 4 formalization are unchanged. All 35 compared declarations are preserved at immutable tag [`v2.00`](https://github.com/david44hello/paper_unbounded-integers-conic-mip/tree/v2.00/lean), and the 11-target Palomar registration is anchored at immutable tag [`v2.02`](https://github.com/david44hello/paper_unbounded-integers-conic-mip/tree/v2.02/lean).
+Lean 4 source: https://github.com/david44hello/paper_unbounded-integers-conic-mip/tree/v2.00/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry `PALOMAR-2026-12-03-000061` v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-12-03-000061&version=1 registers 11 selected statements, covering Theorems 3.1 and 4.2, the sphere non-representability corollary, Lemma 4.1, and the outer-convex-hull remark of Section 5, on tag https://github.com/david44hello/paper_unbounded-integers-conic-mip/tree/v2.02/lean ). All 35 checked statements (Theorems 3.1 and 4.2, the sphere non-representability corollary, Lemma 4.1, the outer-convex-hull remark of Section 5, and selected supporting statements from Sections 3–5) are proved unconditionally using only Lean's three standard axioms.
 
 ## What is in this repository
 
-- `paper/` — frozen PDF of the paper (`Goel_Unbounded_Integers_Conic_MIP_v3.pdf`, v3, 10 pages).
-- `tex/` — public LaTeX source (`Goel_Unbounded_Integers_Conic_MIP_v3.tex` and `figures/`, v3).
+- `paper/` — frozen PDF of the paper (`Goel_Unbounded_Integers_Conic_MIP_v4.pdf`, v4, 10 pages).
+- `tex/` — public LaTeX source (`Goel_Unbounded_Integers_Conic_MIP_v4.tex` and `figures/`, v4).
 - [lean/](lean/) — the Lean 4 formalization of *Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds* (pinned at tag [`v2.00`](https://github.com/david44hello/paper_unbounded-integers-conic-mip/tree/v2.00/lean)). Its README says what is proved and how to verify it.
 - [comparator/](comparator/) — the Lean statements with their proofs left out, and the setup that checks that the proof in `lean/` proves exactly these statements. Its README gives the one command.
 - `SHA256SUMS` — SHA-256 checksums for the tracked repository files.
